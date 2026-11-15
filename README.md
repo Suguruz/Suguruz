@@ -6,7 +6,7 @@
   𐔌ྀི  ᯓ ᗰoya ⑅ ͜͝ | ͜͝ | ͜͝𓈒 ׁ<br>
   7teen ྀི𓐇˚ִִ𓈒  she ╱ her　◟ infj　𓎟　nov29 <br>
   C + H   friendly   ༘  pref whisper 2 int <br>
-  Simeon yume
+  Simeon fan
 <p align="center"> 
   /ᐠ - ˕ -マ Ⳋ
   <div align="center">
