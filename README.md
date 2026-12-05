@@ -16,6 +16,7 @@
     whisper me incase I don't see your message please! I am often offtab <br>
     I do not interact with strangers first, sorry. youre still free to int tho <br>
     do not colorpick, screenshot, or copy my ponies. <br>
+    If I'm not alone, you can usually find me with my friends Yari and Cody, or my boyfriend Ivan <3 <br>
   </details>
 </div>
   <div align="center">
