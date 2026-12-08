@@ -6,6 +6,7 @@
   𐔌ྀི  ᯓ ᗰoya ⑅ ͜͝ | ͜͝ | ͜͝𓈒 ׁ<br>
   8teen ྀི𓐇˚ִִ𓈒  she ╱ her　◟ infj　𓎟　nov29 <br>
   C + H   friendly   ༘  pref whisper 2 int ͜𓐇   <br>
+  𓏼 ̣̣✚ simeon's　n1　fan ︶ ͡ ۫♡　 sign ata 　𓏼𝄄†̥̈ ༙༙ <br>
 <p align="center"> 
   /ᐠ - ˕ -マ Ⳋ
   <div align="center">
