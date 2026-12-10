@@ -3,10 +3,10 @@
 <img img width="300" height="300" src="https://files.catbox.moe/t00qvt.png" /> <br>
 ୧‿̩͙ ˖︵ ꕀ⠀ ♱⠀ ꕀ ︵˖ ‿̩͙୨
 <p align="center">
-  𐔌ྀི  ᯓ ᗰoya ⑅ ͜͝ | ͜͝ | ͜͝𓈒 ׁ<br>
-  8teen ྀི𓐇˚ִִ𓈒  she ╱ her　◟ infj　𓎟　nov29 <br>
-  C + H   friendly   ༘  pref whisper 2 int ͜𓐇   <br>
-  𓏼 ̣̣✚ simeon's　n1　fan ︶ ͡ ۫♡　 sign ata 　𓏼𝄄†̥̈ ༙༙ <br>
+  ᨳິ　ℳoya  𓏼𝄄†̥̈ ༙༙  <br>
+  𐙚 8teen 　she ╱ her 　infj 4w5  ྀི𓐇˚ִִ𓈒 <br>
+  nov29　𖤝　c + h　꒱꒱　　whisper 2 int  <br>
+  𓏼 ̣̣✚ simeon's　n1　fan ︶ ͡ ۫♡　 sign ata　ྀི︶˚̣̣̣ <br>
 <p align="center"> 
   /ᐠ - ˕ -マ Ⳋ
   <div align="center">
