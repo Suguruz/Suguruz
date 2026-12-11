@@ -8,7 +8,7 @@
   nov29　𖤝　c + h　꒱꒱　　whisper 2 int  <br>
   𓏼 ̣̣✚ simeon's　n1　fan ︶ ͡ ۫♡　 sign ata　ྀི︶˚̣̣̣ <br>
 <p align="center"> 
-  /ᐠ - ˕ -マ Ⳋ
+  ⏔⏔⏔ ᛝ ♡ ᛝ ⏔⏔⏔
   <div align="center">
   <details>
     <summary><b>Pony Town Info ᨳଓ</b></summary>
